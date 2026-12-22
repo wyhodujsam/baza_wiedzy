@@ -17,4 +17,5 @@
 | [doc-generator](doc-generator.md) | — | Python 3, regex (CLI tool) |
 | [wyhodujSam](wyhodujsam.md) | 9999 | Java 8, Spring Boot 2.2.6, Maven |
 | [dieta-poc](dieta-poc.md) | 8096 | Java 21, Spring Boot 3.5, vanilla JS (PoC modułu diety) |
+| [radar-cen](radar-cen.md) | 8103 | Java 21, Spring Boot 3.3, React 18, TypeScript, H2 (radar cen telefonów, OPL) |
 | [ogrod-sad](ogrod-sad.md) | — | HTML + SVG + vanilla JS, plan mini sadu (działka 20-33/44) |
